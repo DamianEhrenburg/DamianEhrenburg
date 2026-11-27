@@ -1,29 +1,18 @@
 # Damian Ehrenburg
 
-I work on small practical projects: Telegram bots, API integrations, desktop tools and Godot prototypes.
-
-My main technical portfolio is here:
-
-[Technical portfolio](https://github.com/DamianEhrenburg/portfolio)
-
----
+I build small practical tools: Telegram bots, API integrations and Godot prototypes. Screenshots and notes are collected in the [technical portfolio](https://github.com/DamianEhrenburg/portfolio).
 
 ## Projects
 
 | Project | Stack | Focus |
 |---|---|---|
-| [**Quietfolio**](https://github.com/DamianEhrenburg/quietfolio) | TypeScript, React, Electron, SQLite | Local-first desktop app for a personal book library, catalog search, reading statuses and notes |
-| [**Moodcast**](https://github.com/DamianEhrenburg/moodcast) | Python, Telegram Bot API, Hugging Face, REST API | Telegram bot for movie and TV recommendations based on a mood description |
-| [**AeroNet**](https://github.com/DamianEhrenburg/aeronet) | Python, Telegram Bot API, Google Sheets API | Telegram bot for collecting application forms and saving them to Google Sheets |
-| **Incident 21:37** | Godot 4, GDScript, 3D | Work-in-progress PSX-style horror prototype with scene logic, tasks and in-game time |
-| [**Freedom in Rot: Prologue**](https://d-ehrenburg.itch.io/freedom-in-rot) | Godot 4, GDScript, 3D | Short first-person horror prototype with interaction, UI and localization |
-
----
+| [**AeroNet**](https://github.com/DamianEhrenburg/aeronet) | Python, Telegram Bot API, Google Sheets API, SQLite | Telegram bot for collecting, validating and syncing ISP connection requests |
+| [**Moodcast**](https://github.com/DamianEhrenburg/moodcast) | Python, Telegram Bot API, aiohttp, Hugging Face, SQLite | Telegram bot for movie and TV recommendations based on mood and plot themes |
+| [**Freedom in Rot: Prologue**](https://d-ehrenburg.itch.io/freedom-in-rot) | Godot 4, GDScript, 3D | Published first-person horror prototype with interaction, UI and localization |
 
 ## Main areas
 
-- Telegram bots and API integrations
-- Local desktop tools
-- SQLite-based local storage
-- Godot prototypes and interactive scenes
-- Git, GitHub and technical documentation
+- Telegram bots and external API integrations
+- Local data storage with SQLite
+- Input validation and error handling
+- Godot prototypes and interactive 3D scenes
